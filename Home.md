@@ -1,3 +1,3 @@
-jdbcUrlIs http://abc.com
-userIs user
+jdbcUrlIs=abc.com
+userIs=user
 passwordIs pwd
