@@ -1,1 +1,1 @@
-http://abc.com
+myUrl=http://abc.com
